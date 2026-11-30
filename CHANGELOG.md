@@ -2,6 +2,25 @@
 
 What changed in each version of Autopen MoJo Active.
 
+## 0.1.59 (2026-11-30)
+
+#### archive, admin delete, delete requests and moved-to records
+
+- Anyone signed in can archive or unarchive a listed board
+- Company admins can delete a board for everyone, with an optional board it moved to
+- Delete requests reach the owner, or admins when the owner has been away 30 days
+- Moved-to records show for 30 days so old links lead to the new board
+
+#### Archive boards, delete for everyone with a "moved to", copy link to page
+
+- Archive a shared board for everyone; archived boards fold into an Archived row in their folder
+- Admins can delete a shared board for everyone, not only the person who shared it
+- Point people to the board a deleted one moved to: old links, tabs and search lead there
+- Ask the owner to delete a board; the request shows as a banner on their Home
+- Remove from my list hides a shared board on this computer, and deleting one no longer leaves its card behind
+- Copy link to page in the page menu opens the board on that page
+- Image libraries connect through the system network, and say to turn on Cloudflare WARP when it blocks them
+
 ## 0.1.58 (2026-11-25)
 
 #### Faster big boards, Stop in the composer, page pill, Getty and more
