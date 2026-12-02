@@ -2,6 +2,12 @@
 
 What changed in each version of Autopen MoJo Active.
 
+## 0.1.63 (2026-12-02)
+
+#### New Features
+
+- Feedback slot, so a build with its own feedback board gets Help > Send Feedback
+
 ## 0.1.62 (2026-12-02)
 
 #### hiddenSettings slot leaves Settings pages out of a build
