@@ -2,6 +2,12 @@
 
 What changed in each version of Autopen MoJo Active.
 
+## 0.1.67 (2026-12-03)
+
+#### Fixes
+
+- Zooming a big frame no longer flashes blank
+
 ## 0.1.66 (2026-12-03)
 
 #### Agents report what Autopen couldn't do
