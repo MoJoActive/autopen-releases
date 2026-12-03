@@ -2,6 +2,27 @@
 
 What changed in each version of Autopen MoJo Active.
 
+## 0.1.66 (2026-12-03)
+
+#### Agents report what Autopen couldn't do
+
+- New report_feedback tool files it on the Autopen Sprout board
+- Filed as the person signed in, with app version and platform
+
+#### Shorter notes for big releases
+
+- Newest three features with details become highlights
+- Other sections list a few headlines, then count the rest
+
+#### Improvements
+
+- Big boards open without a freeze and edit faster
+- Faster opens, cheaper edits, smooth with many agents
+
+#### Fixes
+
+- Link the Store Claude app's moved config on Windows
+
 ## 0.1.65 (2026-12-03)
 
 #### Big boards stay smooth on slow machines
