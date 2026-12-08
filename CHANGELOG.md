@@ -2,6 +2,33 @@
 
 What changed in each version of Autopen MoJo Active.
 
+## 0.1.68 (2026-12-08)
+
+#### PowerPoint decks, and PDF from agents
+
+- Export to PowerPoint from the Export dialog, with editable text, shapes and photos
+- Set a frame to PowerPoint 16:9 or 4:3 with Slide size in the Artboard section
+- Agents can export frames to one PDF or PowerPoint deck in the order they pick
+
+#### Your default agent, backdrop drag, and edited voiceover stays voiceover
+
+- Pick your own default agent in Settings or the Agents dialog
+- Dragging inside a background box selects what's in it; locked boxes let clicks through
+- Voiceover an agent edits stays on the Voiceover row and the play bar
+
+#### Edit photos, clean cutouts, SVG logos and steadier stock
+
+- Agents can edit a photo already on the board while keeping the subject
+- Agents can clean a cutout's edges: halos, jagged outlines, leftover background
+- SVG logos work in images and import as editable vector shapes
+
+#### Fixes
+
+- Web pages can no longer badge the Dock icon
+- One row when the conversation compacts
+- A crashed window comes back on its tabs
+- Agents' edits land where they ask
+
 ## 0.1.67 (2026-12-03)
 
 #### Fixes
