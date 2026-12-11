@@ -2,6 +2,22 @@
 
 What changed in each version of Autopen MoJo Active.
 
+## 0.1.72 (2026-12-11)
+
+#### The sidebar opens on accounts with boards
+
+- A With boards | All switch under the accounts filter; it remembers your choice
+- Account rows say when a board there was last opened or shared, green inside a day
+- Accounts with no boards show a dashed tile and No boards under All
+
+#### Improvements
+
+- Board edits send agents shorter results
+
+#### Fixes
+
+- Spent counts tokens the way your limit does
+
 ## 0.1.71 (2026-12-11)
 
 #### See where your Claude tokens went
