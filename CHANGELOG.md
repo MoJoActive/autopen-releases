@@ -2,6 +2,33 @@
 
 What changed in each version of Autopen MoJo Active.
 
+## 0.1.71 (2026-12-11)
+
+#### See where your Claude tokens went
+
+- The composer warns when you are using Claude fast, and a pie next to the model picker shows what this chat spent and what fills it now
+- Every run's token count opens its split: cache read, cache write, input and output
+- Settings › Usage › Where it went shows this window, each conversation and every step of a run; admins can drill into everyone
+
+#### The Tokens chart marks the day counting was fixed
+
+- A dashed line reads "Accurate from here" on the day agent tokens started counting right
+- The usage check picks Usage from the Settings menu
+
+#### Keep Claude Code up to date in the background
+
+- Autopen updates Claude Code shortly after launch and every 6 hours, so agents run on the latest version
+
+#### Improvements
+
+- Photo-heavy pages open several times faster
+
+#### Fixes
+
+- Check other devices' reported runs and keep exports safe in spreadsheets
+- Drop a device's miscounted agent usage
+- Agent runs count only their own tokens, and miscounted totals are dropped
+
 ## 0.1.70 (2026-12-11)
 
 #### Rollout check of who is on which app version
