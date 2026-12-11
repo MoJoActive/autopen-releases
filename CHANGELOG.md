@@ -2,6 +2,21 @@
 
 What changed in each version of Autopen MoJo Active.
 
+## 0.1.69 (2026-12-11)
+
+#### Agents extend photos to a new shape
+
+- Generate extend-image widens or heightens a photo, AI fills the rest
+- Photo edits scale small images up; a failed edit keeps the original
+- PDF export keeps links, including links to frames and pages
+
+#### Fixes
+
+- Filtering accounts keeps their folders
+- Editable PowerPoint for slides with components
+- Text strokes show on the canvas
+- Every photo loads on boards with hundreds of images
+
 ## 0.1.68 (2026-12-08)
 
 #### PowerPoint decks, and PDF from agents
