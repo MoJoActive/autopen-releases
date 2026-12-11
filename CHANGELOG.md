@@ -2,6 +2,40 @@
 
 What changed in each version of Autopen MoJo Active.
 
+## 0.1.70 (2026-12-11)
+
+#### Rollout check of who is on which app version
+
+- A key-protected list of each person's app version, for watching an update roll out
+
+#### One-click download page at autopen.mojoactive.io
+
+- One Download button for your computer, picking Apple silicon or Intel on a Mac
+- The download link is now autopen.mojoactive.io/download
+
+#### Updates and installers behind MoJo sign-in
+
+- The app gets updates through MoJo's server using your work sign-in
+- The team installs Autopen from a sign-in download page
+
+#### New Features
+
+- Crash reports go to the directory
+- Readable by company admins - MoJo apps send crash reports to the MoJo directory - Company admins see them in Settings > Crash reports
+- Crash reports page for company admins - Company admins see recent crash reports in Settings
+- Open one to read its log
+- Save its minidump - The server checks the admin's sign-in before showing anything
+- Plus 3 more new features
+
+#### Fixes
+
+- Big boards no longer run the canvas out of memory - Going through many pages of a big board no longer breaks the canvas after a few dozen pages - Photos, exports
+- Effects and agent image edits free their working memory
+- Add the crash report handler files
+- Pages you leave let go of their images - Decoded images from a page you switched away from are freed
+- Instead of staying until the board closes
+- Plus 6 more fixes
+
 ## 0.1.69 (2026-12-11)
 
 #### Agents extend photos to a new shape
